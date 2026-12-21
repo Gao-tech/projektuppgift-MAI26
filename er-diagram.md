@@ -1,7 +1,9 @@
 # E/R-diagram
 
-Visas som diagram på GitHub eller i VS Code (med Mermaid-tillägg).
-Till inlämningen: exportera som bild eller PDF, t.ex. via <https://mermaid.live>.
+Diagrammet finns exporterat som bild ([er-diagram.png](er-diagram.png)) och PDF ([er-diagram.pdf](er-diagram.pdf)).
+Källan nedan visas också som diagram på GitHub eller i VS Code (med Mermaid-tillägg).
+
+![E/R-diagram](er-diagram.png)
 
 ```mermaid
 erDiagram

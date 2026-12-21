@@ -48,9 +48,16 @@ Tips för att testa:
 - Sök **Ystad**, 2026-12-10 till 2026-12-13, 2 personer → rum 102 syns inte (det är bokat).
 - Sök **Malmö**, 2026-12-08 till 2026-12-10, 6 personer → inga lediga rum.
 
+Alla tester med inmatning och resultat står i [TESTER.md](TESTER.md).
+
 ## Filer
 
 ```
+REFLEKTION.md         reflektion över datamodell, säkerhet, resultat och AI
+TESTER.md             testdokumentation
+er-diagram.png        E/R-diagrammet som bild
+er-diagram.pdf        E/R-diagrammet som PDF
+er-diagram.md         E/R-diagrammet (Mermaid-källa)
 sql/01_tabeller.sql   skapar tabellerna
 sql/02_testdata.sql   testdata (3 orter, 5 boenden, 20 rum, 5 kunder, 25 bokningar)
 sql/03_fragor.sql     SQL-frågorna som jag testade i sqlite3 innan jag använde dem i C#
